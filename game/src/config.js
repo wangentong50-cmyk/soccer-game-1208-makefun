@@ -51,11 +51,13 @@ export const DIFFICULTIES = [
 export const MATCH_LENGTHS = [2, 3, 5]; // real minutes for a full 90' match
 
 // Menu click zones, shared by render.js (drawing) and main.js (clicks).
+// The menu is a side panel; the full-time panel is centred but narrow, so
+// the pitch and both goals stay visible behind both.
 export const MENU_UI = {
-  difficulty: [0, 1, 2].map((i) => ({ x: 452 + i * 132, y: 408, w: 120, h: 40 })),
-  length: [0, 1, 2].map((i) => ({ x: 452 + i * 132, y: 462, w: 120, h: 40 })),
-  kickoff: { x: 500, y: 528, w: 280, h: 56 },
-  rematch: { x: 500, y: 560, w: 280, h: 52 },
+  difficulty: [0, 1, 2].map((i) => ({ x: 58 + i * 122, y: 408, w: 112, h: 40 })),
+  length: [0, 1, 2].map((i) => ({ x: 58 + i * 122, y: 472, w: 112, h: 40 })),
+  kickoff: { x: 58, y: 528, w: 368, h: 54 },
+  rematch: { x: 500, y: 532, w: 280, h: 50 },
 };
 
 export const clamp = (v, lo, hi) => Math.max(lo, Math.min(hi, v));
