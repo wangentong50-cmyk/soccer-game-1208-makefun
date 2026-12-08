@@ -10,7 +10,8 @@
 - Team AI that holds a formation which shifts with the ball, presses in numbers, marks goal-side, makes support runs and picks passes by open lanes; three difficulties (Amateur / Pro / Legend) and 2/3/5-minute matches.
 - Stamina that rewards shaping a move instead of sprint-chasing, ball height and spin, a crowd that bounces louder as danger builds, live commentary, and synthesised WebAudio sound (whistle, kicks, post, saves, goal roar) — no image or audio files, no network requests.
 - Keyboard and mouse (WASD/arrows, Shift sprint, J pass/tackle, hold K to shoot, L through ball, Q switch, mouse aim, click to pass, right-hold to shoot) plus touch joystick and buttons.
-- Source split by job: `config.js` (pitch, teams, formations), `ai.js` (team shape and pressing), `engine.js` (match, ball physics, restarts), `render.js` (stadium, players, scoreboard), `input.js`, `audio.js`, `shots.js`, `main.js`.
+- TV-broadcast presentation: a perspective camera (`broadcast.js`) turns the flat pitch into a trapezoid stadium shot — depth-scaled players in striped kits, 3D goals with net depth, layered stands, floodlights, a scorebug with clock, passing-lane and pressing overlays — while the whole pitch, both goals and both teams stay in frame.
+- Source split by job: `config.js` (pitch, teams, formations), `ai.js` (team shape and pressing), `engine.js` (match, ball physics, restarts), `broadcast.js` (perspective camera and tactical overlays), `render.js` (stadium, players, scorebug), `input.js`, `audio.js`, `shots.js`, `main.js`.
 
 ## Run it
 
